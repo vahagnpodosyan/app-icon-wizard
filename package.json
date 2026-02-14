@@ -1,0 +1,16 @@
+{
+  "name": "app-icon-wizard",
+  "version": "1.0.0",
+  "description": "Browser-based tool for designing and exporting app icons",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite"
+  },
+  "dependencies": {
+    "puppeteer": "^24.37.3"
+  },
+  "devDependencies": {
+    "vite": "^6.3.0"
+  }
+}
