@@ -132,8 +132,9 @@ restore();
 initHistory();
 
 const configSections = document.getElementById('config-sections');
-buildBackgroundSection(configSections);
+// Place Icon upload first for easier access
 buildIconSection(configSections);
+buildBackgroundSection(configSections);
 buildFontSection(configSections);
 buildEffectsSection(configSections);
 
